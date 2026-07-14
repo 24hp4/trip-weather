@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TripWeather — check your destination before you book</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>TripWeather ⛅</h1>
+    <p class="tagline">Type any city, get live weather + a 7-day forecast. Powered by the Open-Meteo API.</p>
+  </header>
+
+  <main>
+    <form id="search-form" class="search">
+      <input
+        type="text"
+        id="city-input"
+        placeholder="Try Tokyo, Lisbon, Banff..."
+        aria-label="City name"
+        required
+      />
+      <button type="submit">Check weather</button>
+    </form>
+
+    <!-- status messages (loading / errors) -->
+    <p id="status" class="status" hidden></p>
+
+    <!-- current conditions -->
+    <section id="current" class="current" hidden>
+      <h2 id="location-name"></h2>
+      <p class="big-temp"><span id="current-temp"></span>°C</p>
+      <p id="current-desc"></p>
+      <p id="current-wind" class="muted"></p>
+    </section>
+
+    <!-- 7-day forecast cards -->
+    <section id="forecast" class="forecast"></section>
+  </main>
+
+  <footer class="footer">
+    <p>Built by Harsh Patel — because checking a destination's weather shouldn't take five tabs.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
